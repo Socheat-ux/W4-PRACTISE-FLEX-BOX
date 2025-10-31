@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 3</title>
+</head>
+<style>
+    body{
+        margin: 0;
+        padding: 0;
+    }
+
+    .Main{
+        color: white;
+        height: 100vh;
+        display: flex;
+        gap: 1em;
+        flex-direction: column;
+    }
+
+    .header{
+        background: #1e90ff;
+        display: flex;
+        border-radius: 0.5rem;
+        padding: 20px;
+        box-shadow: 2px 2px 1px 3px  #0077ea;
+
+    }
+    .container{
+        display: flex;
+        flex-direction: row;
+        flex-grow: 1;
+        gap: 1em;  
+    }
+
+    .sidebar{
+        background: #ff6347;
+        display: flex;
+        border-radius: 0.5rem;
+        padding: 50px;
+        box-shadow: 2px 2px 1px 2px #e02200;
+    }
+
+    .subContainer{
+        background: #3cb371;
+        display: flex;
+        border-radius: 0.5rem;
+        flex-grow: 1;
+        padding: 1em;
+        box-shadow: 2px 2px 1px 2px #2f8d59;
+        flex-direction: column;
+        
+    }
+
+    #itemContainer{
+        display: flex;
+        flex-direction: row;
+        gap: 2rem;
+
+    }
+
+    .item{
+        background: #2f8d59;
+        display: flex;
+        gap: 1em;
+        border-radius: 0.5rem;
+        padding-left: 10px;
+        height: 80px;
+        width: 80px;
+        box-shadow: 2px 2px 1px 2px  #226741;
+    }
+
+    .footer{
+        background: #4169e1;
+        display: flex;
+        border-radius: 0.5rem;
+        padding: 20px;
+        box-shadow: 2px 2px 1px 2px  #1d44b8;
+    }
+
+</style>
+<body>
+    <div class="Main">
+        <div class="header">header</div>
+        <div class="container">
+            <div class="subContainer">Main
+                <div id="itemContainer">
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                    <div class="item">item</div>
+                </div>
+            </div>
+            <div class="sidebar">sidebar</div>
+        </div>
+        <div class="footer">footer</div>
+    </div>
+    
+</body>
+</html>
